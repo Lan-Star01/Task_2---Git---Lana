@@ -1,5 +1,5 @@
-line 1
-line 2
+step 7 changed line 1
+step 7 changed line 2
 line 3
 line 4
 line 5
